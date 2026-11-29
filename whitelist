@@ -230,5 +230,9 @@
   "hay6667890": {
     "type": "Staff",
     "expires": null
+  },
+  "baconhead8947": {
+    "type": "Client",
+    "expires": "02/12/2026"
   }
 }
