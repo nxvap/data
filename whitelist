@@ -250,5 +250,9 @@
   "joaoking887": {
     "type": "King",
     "expires": null
+  },
+  "agatha052002": {
+    "type": "Admin",
+    "expires": null
   }
 }
