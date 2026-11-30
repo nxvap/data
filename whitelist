@@ -246,5 +246,9 @@
   "rexgamer_2321": {
     "type": "Client",
     "expires": "03/12/2026"
+  },
+  "joaoking887": {
+    "type": "King",
+    "expires": null
   }
 }
