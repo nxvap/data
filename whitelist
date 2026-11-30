@@ -234,5 +234,9 @@
   "agatha052002": {
     "type": "Admin",
     "expires": null
+  },
+  "usuariovx007": {
+    "type": "Client",
+    "expires": null
   }
 }
