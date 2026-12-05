@@ -266,5 +266,9 @@
   "poderoso_tisunamix": {
     "type": "Admin",
     "expires": "05/01/2027"
+  },
+  "sixsevenr6767": {
+    "type": "Client",
+    "expires": null
   }
 }
