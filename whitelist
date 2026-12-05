@@ -258,5 +258,9 @@
   "cupcakes_8y": {
     "type": "Temporal",
     "expires": "15/12/2026"
+  },
+  "dhuane_93": {
+    "type": "Temporal",
+    "expires": "10/12/2026"
   }
 }
