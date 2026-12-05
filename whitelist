@@ -211,10 +211,6 @@
     "type": "Staff",
     "expires": null
   },
-  "bananaboss63f": {
-    "type": "Client",
-    "expires": "02/12/2026"
-  },
   "1x_gg": {
     "type": "Client",
     "expires": "07/12/2026"
