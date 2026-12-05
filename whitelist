@@ -250,5 +250,9 @@
   "ablanstarbebegimx28": {
     "type": "Temporal",
     "expires": "10/12/2026"
+  },
+  "bokkalinda": {
+    "type": "Temporal",
+    "expires": "15/12/2026"
   }
 }
