@@ -274,5 +274,9 @@
   "gb777_s": {
     "type": "Cr7",
     "expires": null
+  },
+  "randomjxv": {
+    "type": "Vip",
+    "expires": null
   }
 }
