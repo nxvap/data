@@ -290,5 +290,9 @@
   "pedrinho123gamer75": {
     "type": "Client",
     "expires": null
+  },
+  "weroversec": {
+    "type": "Client",
+    "expires": "08/12/2026"
   }
 }
