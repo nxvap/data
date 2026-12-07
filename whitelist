@@ -282,5 +282,9 @@
   "maumau17457": {
     "type": "Admin",
     "expires": null
+  },
+  "rogels12": {
+    "type": "Client",
+    "expires": null
   }
 }
