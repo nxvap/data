@@ -318,5 +318,9 @@
   "testadordescriptrss": {
     "type": "Admin",
     "expires": null
+  },
+  "tozo10gamer": {
+    "type": "Cliente",
+    "expires": null
   }
 }
