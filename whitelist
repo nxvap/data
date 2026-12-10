@@ -315,10 +315,6 @@
     "type": "Client",
     "expires": "13/12/2026"
   },
-  "testadordescriptrss": {
-    "type": "Admin",
-    "expires": null
-  },
   "tozo10gamer": {
     "type": "Cliente",
     "expires": null
