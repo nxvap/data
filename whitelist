@@ -228,8 +228,8 @@
     "expires": null
   },
   "ardaheh0": {
-    "type": "Client",
-    "expires": "10/12/2026"
+    "type": "Admin",
+    "expires": null
   },
   "mandrako34": {
     "type": "Client",
