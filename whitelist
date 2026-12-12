@@ -246,5 +246,9 @@
   "testadordescriptsrss": {
     "type": "Admin",
     "expires": null
+  },
+  "veitakou_alt": {
+    "type": "Administrator",
+    "expires": null
   }
 }
