@@ -275,10 +275,6 @@
     "type": "Client",
     "expires": null
   },
-  "weroversec": {
-    "type": "Client",
-    "expires": "08/12/2026"
-  },
   "theyluvv_ld": {
     "type": "Client",
     "expires": null
