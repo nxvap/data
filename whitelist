@@ -115,10 +115,6 @@
     "type": "Client",
     "expires": null
   },
-  "sidneymac2016": {
-    "type": "Client",
-    "expires": null
-  },
   "ttccvv5": {
     "type": "Gimmy",
     "expires": null
