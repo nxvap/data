@@ -115,10 +115,6 @@
     "type": "Client",
     "expires": null
   },
-  "sharp_boo": {
-    "type": "Client",
-    "expires": null
-  },
   "sidneymac2016": {
     "type": "Client",
     "expires": null
