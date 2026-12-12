@@ -207,10 +207,6 @@
     "type": "Staff",
     "expires": null
   },
-  "1x_gg": {
-    "type": "Client",
-    "expires": "07/12/2026"
-  },
   "joaoking887": {
     "type": "King",
     "expires": null
