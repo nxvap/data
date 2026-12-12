@@ -19,10 +19,6 @@
     "type": "Client",
     "expires": "30/12/2026"
   },
-  "ch_ract3r": {
-    "type": "Client",
-    "expires": "30/12/2026"
-  },
   "robloxian_uv30thinq": {
     "type": "Owner",
     "expires": null
