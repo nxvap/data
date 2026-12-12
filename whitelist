@@ -231,10 +231,6 @@
     "type": "Dono do x",
     "expires": null
   },
-  "gaochee2442": {
-    "type": "Client",
-    "expires": "09/12/2026"
-  },
   "redstonepzmaster": {
     "type": "Admin",
     "expires": null
