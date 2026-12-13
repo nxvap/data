@@ -250,5 +250,9 @@
   "veitakou_alt": {
     "type": "Administrator",
     "expires": null
+  },
+  "theteachst": {
+    "type": "Client",
+    "expires": "30/12/2026"
   }
 }
