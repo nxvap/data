@@ -262,5 +262,9 @@
   "lainkanrock234": {
     "type": "Admin de admins",
     "expires": null
+  },
+  "goku_blackgod90": {
+    "type": "Admin",
+    "expires": null
   }
 }
