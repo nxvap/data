@@ -274,5 +274,9 @@
   "yeeyerettete": {
     "type": "Admin",
     "expires": null
+  },
+  "taeako_294": {
+    "type": "Booster",
+    "expires": "18/01/2027"
   }
 }
