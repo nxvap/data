@@ -274,5 +274,9 @@
   "taeako_294": {
     "type": "Booster",
     "expires": "18/01/2027"
+  },
+  "zahipa92": {
+    "type": "Client",
+    "expires": "23/12/2026"
   }
 }
