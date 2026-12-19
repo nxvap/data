@@ -292,7 +292,7 @@
     "expires": "19/01/2027"
   },
   "misa_fane7": {
-    "type": "Client",
+    "type": "Admin",
     "expires": null
   }
 }
