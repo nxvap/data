@@ -290,5 +290,9 @@
   "gouh508": {
     "type": "Client",
     "expires": "19/01/2027"
+  },
+  "misa_fane7": {
+    "type": "Client",
+    "expires": null
   }
 }
