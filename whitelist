@@ -298,5 +298,9 @@
   "xxeymen17_xx": {
     "type": "Admin",
     "expires": null
+  },
+  "j3uei3i32": {
+    "type": "Client",
+    "expires": "05/01/2027"
   }
 }
