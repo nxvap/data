@@ -302,5 +302,9 @@
   "j3uei3i32": {
     "type": "Client",
     "expires": "05/01/2027"
+  },
+  "chara_xz1": {
+    "type": "Senior admin",
+    "expires": null
   }
 }
