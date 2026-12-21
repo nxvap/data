@@ -322,5 +322,9 @@
   "stars_lukz": {
     "type": "Admin",
     "expires": null
+  },
+  "robloxian_uv30thinq": {
+    "type": "Owner",
+    "expires": null
   }
 }
