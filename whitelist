@@ -326,5 +326,9 @@
   "robloxian_uv30thinq": {
     "type": "Owner",
     "expires": null
+  },
+  "mandreke_rafis": {
+    "type": "Client",
+    "expires": "05/01/2027"
   }
 }
