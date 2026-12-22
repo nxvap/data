@@ -326,9 +326,5 @@
   "robloxian_uv30thinq": {
     "type": "Owner",
     "expires": null
-  },
-  "brookhavenowner367": {
-    "type": "Client",
-    "expires": "31/12/2026"
   }
 }
