@@ -330,5 +330,9 @@
   "mandreke_rafis": {
     "type": "Client",
     "expires": "05/01/2027"
+  },
+  "zzlucas7": {
+    "type": "Admin",
+    "expires": null
   }
 }
