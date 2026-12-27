@@ -338,5 +338,9 @@
   "proui54e": {
     "type": "Admin",
     "expires": null
+  },
+  "rip_gli244": {
+    "type": "Client",
+    "expires": "27/01/2027"
   }
 }
