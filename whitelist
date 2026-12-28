@@ -346,5 +346,9 @@
   "roubandoacena7": {
     "type": "Client",
     "expires": "30/12/2026"
+  },
+  "riiicore_36": {
+    "type": "Client",
+    "expires": "03/01/2027"
   }
 }
