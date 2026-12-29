@@ -358,5 +358,9 @@
   "nao_sounick": {
     "type": "Parceiro",
     "expires": "29/02/2027"
+  },
+  "user:xhz_07": {
+    "type": "Client",
+    "expires": null
   }
 }
