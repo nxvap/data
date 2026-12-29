@@ -350,5 +350,9 @@
   "riiicore_36": {
     "type": "Client",
     "expires": "03/01/2027"
+  },
+  "pinguim_7332": {
+    "type": "Kibi",
+    "expires": null
   }
 }
