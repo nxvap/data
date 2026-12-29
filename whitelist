@@ -354,5 +354,9 @@
   "pinguim_7332": {
     "type": "Kibi",
     "expires": null
+  },
+  "nao_sounick": {
+    "type": "Parceiro",
+    "expires": "29/02/2027"
   }
 }
