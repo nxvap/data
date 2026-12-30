@@ -243,10 +243,6 @@
     "type": "Client",
     "expires": "30/12/2026"
   },
-  "corintiocosi": {
-    "type": "Client",
-    "expires": "17/12/2026"
-  },
   "lainkanrock234": {
     "type": "Admin de admins",
     "expires": null
