@@ -99,10 +99,6 @@
     "type": "Client",
     "expires": null
   },
-  "oregon_shibok": {
-    "type": "Client",
-    "expires": null
-  },
   "minuzin_ofc01": {
     "type": "Client",
     "expires": null
