@@ -274,5 +274,9 @@
   "xhz_07": {
     "type": "Client",
     "expires": null
+  },
+  "mango_pro523": {
+    "type": "Client",
+    "expires": "02/01/2027"
   }
 }
