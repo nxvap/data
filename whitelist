@@ -39,10 +39,6 @@
     "type": "Client",
     "expires": null
   },
-  "admindetodoslosjuego": {
-    "type": "Client",
-    "expires": null
-  },
   "bytebandit_ofici": {
     "type": "Client",
     "expires": null
