@@ -43,10 +43,6 @@
     "type": "Client",
     "expires": null
   },
-  "poppa_o22": {
-    "type": "Client",
-    "expires": "29/12/2026"
-  },
   "bytebandit_ofici": {
     "type": "Client",
     "expires": null
