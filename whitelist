@@ -278,5 +278,9 @@
   "luffymi_4": {
     "type": "Admin",
     "expires": null
+  },
+  "ejjejeue91": {
+    "type": "Client",
+    "expires": "03/01/2027"
   }
 }
