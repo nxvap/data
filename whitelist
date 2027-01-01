@@ -282,5 +282,9 @@
   "ejjejeue91": {
     "type": "Client",
     "expires": "03/01/2027"
+  },
+  "tio_paulo00014": {
+    "type": "Admin",
+    "expires": null
   }
 }
